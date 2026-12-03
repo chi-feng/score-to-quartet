@@ -1,0 +1,5 @@
+*.wav
+*.mp3
+work/
+__pycache__/
+.DS_Store

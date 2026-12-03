@@ -1,0 +1,13 @@
+{
+  "seconds": 69,
+  "wet": 0.24,
+  "room": 0.42,
+  "rest_gate": {"render_dir": "work", "db": 8},
+  "phrase_shape": {"render_dir": "work", "db": 1.5},
+  "voices": [
+    {"voice": "sop",   "file": "work/aligned/sop.wav",   "lag_s": 0, "pan": -0.3,  "gain_db": 0.5},
+    {"voice": "alto",  "file": "work/aligned/alto.wav",  "lag_s": 0, "pan": 0.3,   "gain_db": 0.0},
+    {"voice": "tenor", "file": "work/aligned/tenor.wav", "lag_s": 0, "pan": -0.12, "gain_db": 0.5},
+    {"voice": "bass",  "file": "work/aligned/bass.wav",  "lag_s": 0, "pan": 0.08,  "gain_db": 2.0}
+  ]
+}
